@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@theme{
+  --color-primary: #ff5252;
+}
+
+*{margin:0px;box-sizing:border-box;}
+body{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  background:#f5f0f0;
+  color: #3e3e3e;
+  overflow-x: hidden;
+
+}
+
+p{font-size: 14px; line-height: 25px; margin-bottom: 10px; margin-top: 10px;}
+
+h1,h2,h3,h4,h5,h6{font-weight: 600;}
+::-webkit-scrollbar{width: 8px !important;height: 3px !important;}
+::-webkit-scrollbar-thumb{background:#ff5252;}
+::-webkit-scrollbar-track{background-color: #fff;}
+
+
+.container{
+  width: 95%;margin: auto;
+}
+.btn-org{background: #ff5252 !important;color: #fff !important;font-weight: 500; font-size: 16px
+;padding: 10px 20px !important;}
+
+.btn-org:hover{background-color: #1e1e1e !important; }
+.link:hover{color: #ff5252}
+.MuiBadge-badge{ background-color: #ff5252 !important ;}
+nav button{ text-transform: capitalize !important ;  }
+.sliderHome{overflow: inherit !important;}
+.swiper-button-prev, .swiper-button-next{
+  align-content: center;background: #fff;border-radius: 100%;width: 45px; height: 45px;min-width: 45px;
+}
+.swiper-button-prev:hover,.swiper-button-next:hover {
+  background-color: #ff5252 !important;
+}
+.swiper-button-prev:hover::after,.swiper-button-next:hover::after {
+  color: #fff !important;
+}
+.swiper-button-prev::after,.swiper-button-next::after{
+  font-size: 30px !important;color: #000;
+}
+
+
+.Smlbtn .swiper-button-prev, .Smlbtn .swiper-button-next{width: 35px !important;height: 35px !important;
+  min-width: 30px !important;top: 50% !important;
+}
+.Smlbtn .swiper-button-prev::after,.Smlbtn .swiper-button-next::after{font-size: 12px !important;color: #000;
+}
+
+.Smlbtn .swiper-button-prev:hover,.Smlbtn .swiper-button-next:hover{background: #ff5252 !important;}
+
+.homeCatSlider{overflow: inherit;}
+.homeCatSlider .swiper-button-prev,.homeCatSlider .swiper-button-next{width: 35px;height: 35px;min-width: 35px;}
+.homeCatSlider.swiper-button-prev::after,.homeCatSlider.swiper-button-next::after{font-size: 16px !important;}
+.homeCatSlider .swiper-button-prev{left:-10px !important;}
+.homeCatSlider .swiper-button-next{right:-10px !important;}
+.homeCatSlider .swiper-button-prev:hover,.homeCatSlider .swiper-button-next:hover{background: #ff5252 !important;}
+.homeCatSlider .swiper-button-prev:hover::after,.homeCatSlider .swiper-button-next:hover::after{
+  color: #fff !important;
+}
+.homeCatSlider .item:hover img{transform: scale(1.1);}
+.MuiTabs-indicator{background-color: #ff5252 !important;}
+.MuiTab-textColorPrimary.Mui-selected{color: #ff5252 !important;
+
+}
+.ProductSlider .swiper-wrapper{
+  padding: 15px;margin-left: 15px;margin-right: -15px;}
+
+  /* === FEATURED PRODUCT SLIDER FIX === */
+.mySwiper .swiper-button-prev,
+.mySwiper .swiper-button-next {
+  top: 40% !important; /* adjust vertical position if needed */
+  z-index: 10;
+}
+
+.mySwiper .swiper-button-prev {
+  left: -15px !important; /* move left button away from product */
+}
+
+.mySwiper .swiper-button-next {
+  right: -15px !important; /* move right button away from product */
+}
+
+  .css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.Mui-checked,
+  .css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminte{color: #ff5252 !important;}
+  .MuiFormControlLabel-label{font-size: 12px !important;}
+  .MuiCheckbox-root{padding: 6px !important;}
+  .ReactCollapse--collapse{transition: height 400ms;}
+  .itemViewActions button.active svg{color:#ff5252 !important ;opacity: 1;}
+  .Mui-selected.MuiPaginationItem-page{background:#ff5252 !important; color: #fff !important;}
+  
+  .ZoomProductSliderThumbs .swiper-wrapper{padding-top: 30px;}
+  
+  .ZoomProductSliderThumbs .swiper-button-next{bottom: 0px !important ;right: inherit !important;
+    top: inherit !important; width: 100% !important;height: 30px !important;border-radius: 0px !important;}
+
+    .ZoomProductSliderThumbs .swiper-button-next::after{transform: rotate(90deg);}
+
+    .ZoomProductSliderThumbs .swiper-button-prev{top: 20px !important ;left:0 !important;
+      width: 100% !important;height: 30px !important;border-radius: 0px !important;}
+
+      
+    .ZoomProductSliderThumbs .swiper-button-prev::after{transform: rotate(90deg);}
+  /* For your zoom product thumbs slider */
+.ZoomProductSliderThumbs .swiper-button-prev { left: -15px; }
+.ZoomProductSliderThumbs .swiper-button-next {right: -15px; 
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.reviewSroll::-webkit-scrollbar{width: 5px !important;}
+.reviewSroll::-webkit-scrollbar-thumb{background: #ccc !important;}
