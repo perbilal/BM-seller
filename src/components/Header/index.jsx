@@ -9,6 +9,8 @@ import { GoGitCompare } from "react-icons/go";
 import { FaHeart } from "react-icons/fa";
 import Tooltip from '@mui/material/Tooltip';
 import Navigation from './Navigation'; 
+import { MyContext } from "../../context/MyContext";
+
 
 const StyledBadge = styled(Badge)(({ theme }) => ({
     '& .MuiBadge-badge': {
@@ -20,6 +22,8 @@ const StyledBadge = styled(Badge)(({ theme }) => ({
   }));
 
 const Header =()=>{
+
+    const context = useContext(MyContext);
     return(
         <header className="bg-white">
             <div className="top-strip min-h-[50px] border-t-[1px] border-gray-300 border-b-[1px]">
@@ -80,7 +84,7 @@ const Header =()=>{
 
                              <li>
                              <Tooltip title="Cart">
-                             <IconButton aria-label="cart">
+                             <IconButton aria-label="cart"onClick={()=>context.cartOpen(true)}>
                                <StyledBadge badgeContent={4} color="secondary">
                               < MdOutlineShoppingCart />
                                </StyledBadge>

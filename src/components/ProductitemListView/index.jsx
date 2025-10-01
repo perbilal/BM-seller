@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import "../Productitem/style.css"
 import { Link } from 'react-router-dom';
 import Rating from '@mui/material/Rating';
@@ -6,9 +6,10 @@ import Button  from '@mui/material/Button';
 import { FaRegHeart } from "react-icons/fa6";
 import { GoGitCompare } from "react-icons/go";
 import { MdOutlineShoppingCart, MdOutlineZoomInMap } from "react-icons/md";
-
+import { MyContext } from "../../context/MyContext";
 
 const Productitem = () => {
+    const context = useContext(MyContext); 
   return (
     <div className='Productitem relative group shadow-lg rounded-md overflow-hidden border-0.5 border-[rgba(0,0,0,0.9)]  flex items-center'>
   
@@ -38,7 +39,8 @@ const Productitem = () => {
     <div className='actions absolute top-[-200px] right-[5px] z-50 flex items-center
       gap-2 flex-col w-[50px] transition-all duration-300 group-hover:top-[10px]'>
       <Button className="!w-[35px] !h-[35px] !min-w-[35px] !rounded-full
-        text-black  !bg-white hover:!bg-primary hover:text-white">
+        text-black  !bg-white hover:!bg-primary hover:text-white"
+        onClick={()=>context.setOpenProductDetailsModel(true)}>
         <MdOutlineZoomInMap className='text-[18px]  text-black ' />
       </Button>
   

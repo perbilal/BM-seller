@@ -19,8 +19,8 @@ export const ProductZoom = () => {
   }
    return (
          <>
-          <div className='flex gap-3'>
-         <div className='slider w-[15%]'>
+          <div className='flex gap-3 !mt-8'>
+         <div className='slider w-[15%] '>
          <Swiper
          ref={zoomSliderSmall}
          direction={'vertical'}
